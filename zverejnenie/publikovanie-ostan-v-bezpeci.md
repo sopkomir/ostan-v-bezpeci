@@ -1,12 +1,12 @@
-# Publikovanie: Ostaň v bezpečí
+# Publikovanie: Ostaň v bezpečí
 
 ## 1. Deploy to GitHub Pages
 
-1. Create a new **public** repository named `ostan-v-bezpeci`.
+1. Create a new **public** repository named `ostan-v-bezpeci`.
 2. Unzip `ostan-v-bezpeci.zip` and upload everything to the repository root: `index.html`, `misia-1.html` … `misia-8.html`, `skuska.html`, `ostan-v-bezpeci-hero.jpg`, `README.md` and the whole `pdf` folder (keep all file names).
-3. Go to **Settings → Pages → Build and deployment → Deploy from a branch**, choose `main` and `/(root)`, save.
+3. Go to **Settings → Pages → Build and deployment → Deploy from a branch**, choose `main` and `/(root)`, save.
 4. After 1–2 minutes the course runs at `https://sopkomir.github.io/ostan-v-bezpeci/`.
-5. To update a mission or PDF later, upload the new file with the same name.
+5. To update a mission or PDF later, upload the new file with the same name.
 
 ## 2. Iframe pre Zavretú školu
 
@@ -26,20 +26,20 @@
 
 ### Facebook
 
-Zaznie siréna, tón stúpa a klesá. Vieš, čo to znamená? A zavrieš sa do pivnice, alebo pôjdeš hore? 🚨
+Zaznie siréna, tón stúpa a klesá. Vieš, čo to znamená? A zavrieš sa do pivnice, alebo pôjdeš hore? 🚨
 
-Pripravil som bezplatný kurz ochrany života pre základné školy. Žiaci v ňom nič nebifľujú, ale v príbehoch z vlastných očí sa rozhodujú a hneď vidia dôsledky:
+Pripravil som bezplatný kurz ochrany života pre základné školy. Žiaci v ňom nič nebifľujú, ale v príbehoch z vlastných očí sa rozhodujú a hneď vidia dôsledky:
 
-🧪 únik chlóru a varovné signály
-🌊 povodeň a evakuácia
-⛰️ mapa, buzola a búrka na hrebeni
-🔥 požiar v škole
-❤️ resuscitácia a defibrilátor AED
-🕯️ trojdňový blackout v zime
+🧪 únik chlóru a varovné signály
+🌊 povodeň a evakuácia
+⛰️ mapa, buzola a búrka na hrebeni
+🔥 požiar v škole
+❤️ resuscitácia a defibrilátor AED
+🕯️ trojdňový blackout v zime
 ☢️ havária jadrovej elektrárne
-📺 falošné správy a krízové stavy
+📺 falošné správy a krízové stavy
 
-Na konci je záverečná skúška s osvedčením. Ku každej misii je pracovný list, karty stanovíšť na účelové cvičenie a metodický list pre učiteľa, podľa nového ŠVP (Dodatok č. 5).
+Na konci je záverečná skúška s osvedčením. Ku každej misii je pracovný list, karty stanovíšť na účelové cvičenie a metodický list pre učiteľa, podľa nového ŠVP (Dodatok č. 5).
 
 Zadarmo, na mobile, tablete aj počítači, bez registrácie.
 
@@ -49,17 +49,17 @@ Zadarmo, na mobile, tablete aj počítači, bez registrácie.
 
 Vieš, čo znamená siréna, ktorá dve minúty kolíše? 🚨
 
-Ostaň v bezpečí: 8 príbehových misií o ochrane života. Chlór, povodeň, hory, požiar, resuscitácia, blackout, radiácia aj falošné správy. Na konci skúška s osvedčením. Zadarmo, bez registrácie.
+Ostaň v bezpečí: 8 príbehových misií o ochrane života. Chlór, povodeň, hory, požiar, resuscitácia, blackout, radiácia aj falošné správy. Na konci skúška s osvedčením. Zadarmo, bez registrácie.
 
-Link v bio 🔗
+Link v bio 🔗
 
 #zavretaskola #ucitelia #skola #ochranazivota #prvapomoc #civilnaochrana #telesna #vzdelavanie
 
 ### X / LinkedIn
 
-V kríze nie je čas listovať v zošite. Deti potrebujú rozhodnutie vyskúšať skôr, ako ho budú potrebovať naozaj.
+V kríze nie je čas listovať v zošite. Deti potrebujú rozhodnutie vyskúšať skôr, ako ho budú potrebovať naozaj.
 
-Ostaň v bezpečí je bezplatný kurz ochrany života pre ZŠ: 8 príbehových misií (chlór, povodeň, hory, požiar, KPR a AED, blackout, radiácia, krízové stavy), záverečná skúška s osvedčením a 24 PDF pre učiteľov podľa ŠVP.
+Ostaň v bezpečí je bezplatný kurz ochrany života pre ZŠ: 8 príbehových misií (chlór, povodeň, hory, požiar, KPR a AED, blackout, radiácia, krízové stavy), záverečná skúška s osvedčením a 24 PDF pre učiteľov podľa ŠVP.
 
 Na mobile aj tablete, bez registrácie.
 
