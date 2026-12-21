@@ -8,7 +8,7 @@ Na takéto otázky sa v škole zvyčajne odpovedá poučkou. V skutočnej krí
 
 ## Prečo príbehy?
 
-Žiak neodpovedá na kvíz. Ocitne sa v príbehu z vlastných očí, rozhliada sa po kuchyni, chodbe či lese a rozhoduje sa. Každé rozhodnutie má dôsledok a vysvetlenie: nielen „nesprávne“, ale aj prečo. Na konci misie vidí, čo zvládol a čo si má zopakovať, a to aj s odkazom na zdroj.
+Žiak neodpovedá na kvíz. Ocitne sa priamo v príbehu, všetko vidí vlastnými očami, rozhliada sa po kuchyni, chodbe či lese a rozhoduje sa. Každé rozhodnutie má dôsledok a vysvetlenie: nielen „nesprávne“, ale aj prečo. Na konci misie vidí, čo zvládol a čo si má zopakovať, a to aj s odkazom na zdroj.
 
 Postavy sa vracajú: mladšia sestra Ema, kamarát Samo, mama, učiteľka. Vzniká tak jeden svet, v ktorom sa poznatky prepájajú. Pri chlóre v prvej misii sa žiak naučí, že do pivnice nie, lebo ťažký plyn steká dolu. Pri rádioaktívnom úniku v siedmej misii je pivnica naopak dobrý úkryt. Žiak musí pochopiť, že správny postup závisí od hrozby.
 

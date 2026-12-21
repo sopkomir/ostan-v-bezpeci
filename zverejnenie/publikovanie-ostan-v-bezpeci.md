@@ -28,7 +28,7 @@
 
 Zaznie siréna, tón stúpa a klesá. Vieš, čo to znamená? A zavrieš sa do pivnice, alebo pôjdeš hore? 🚨
 
-Pripravil som bezplatný kurz ochrany života pre základné školy. Žiaci v ňom nič nebifľujú, ale v príbehoch z vlastných očí sa rozhodujú a hneď vidia dôsledky:
+Pripravil som bezplatný kurz ochrany života pre základné školy. Žiaci v ňom nič nebifľujú, ale krízové situácie si vyskúšajú nanečisto: sami sa rozhodujú a hneď vidia dôsledky:
 
 🧪 únik chlóru a varovné signály
 🌊 povodeň a evakuácia
